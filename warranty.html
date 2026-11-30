@@ -1,150 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZMWVTXSWFM"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZMWVTXSWFM');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZMWVTXSWFM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZMWVTXSWFM');
+  </script>
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Register Your Lifetime Warranty — Ward Rain&amp;Sun</title>
-  <meta name="description" content="Register your Ward Rain&Sun umbrella lifetime warranty online. Have your email, Amazon Order ID, and a clear product photo ready." />
+  <title>Activate Your Lifetime Warranty — Ward Rain&amp;Sun</title>
+  <meta
+    name="description"
+    content="Activate your Ward Rain&Sun lifetime warranty by emailing your Amazon Order ID and a clear product photo within 30 days of purchase."
+  />
   <meta name="robots" content="noindex" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
 
   <style>
-    /* ─── Reset & Variables ─────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     :root {
-      --navy:   #0C2340;
-      --gold:   #C9A96E;
-      --gold-dark: #A8823E;
-      --gold-light: #DFC08A;
-      --cream:  #F5F0E8;
-      --slate:  #4A6080;
-      --slate-light: #6B82A0;
-      --white:  #FFFFFF;
-      --error:  #C0392B;
-      --error-bg: #FDF0EE;
-      --success: #2E7D5E;
-      --radius: 10px;
-      --shadow: 0 4px 24px rgba(12,35,64,0.10);
-      --shadow-lg: 0 8px 40px rgba(12,35,64,0.16);
+      --navy: #0c2340;
+      --gold: #c9a96e;
+      --gold-dark: #a8823e;
+      --cream: #f5f0e8;
+      --cream-light: #fbf8f3;
+      --slate: #4a6080;
+      --slate-light: #6b82a0;
+      --white: #ffffff;
+      --success: #2e7d5e;
+      --border: rgba(12, 35, 64, 0.12);
+      --radius: 12px;
+      --shadow: 0 8px 32px rgba(12, 35, 64, 0.12);
       --transition: 0.22s ease;
     }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
-      font-family: 'DM Sans', sans-serif;
       background: var(--cream);
       color: var(--navy);
+      font-family: 'DM Sans', sans-serif;
       min-height: 100vh;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ─── Top Gold Line ─────────────────────────────────── */
-    .top-bar {
-      height: 3px;
-      background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 50%, var(--navy) 100%);
+    a {
+      color: inherit;
     }
 
-    /* ─── Navigation ────────────────────────────────────── */
+    .top-bar {
+      background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 50%, var(--navy) 100%);
+      height: 3px;
+    }
+
     nav {
-      background: var(--navy);
-      padding: 0 24px;
-      height: 60px;
-      display: flex;
       align-items: center;
+      background: var(--navy);
+      display: flex;
+      height: 60px;
       justify-content: center;
+      padding: 0 24px;
     }
 
     .nav-logo {
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: 1.15rem;
       color: var(--white);
-      text-decoration: none;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
       letter-spacing: 0.04em;
+      text-decoration: none;
     }
 
     .nav-logo span {
       color: var(--gold);
     }
 
-    /* ─── Hero Header ────────────────────────────────────── */
     .hero {
       background: var(--navy);
-      padding: 30px 24px 48px;
-      text-align: center;
-      position: relative;
       overflow: hidden;
+      padding: 34px 24px 68px;
+      position: relative;
+      text-align: center;
     }
 
     .hero::before {
+      background: radial-gradient(ellipse at 50% 120%, rgba(201, 169, 110, 0.17) 0%, transparent 70%);
       content: '';
-      position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 50% 120%, rgba(201,169,110,0.12) 0%, transparent 70%);
       pointer-events: none;
+      position: absolute;
     }
 
     .hero-content {
       margin: 0 auto;
-      max-width: 620px;
+      max-width: 670px;
       position: relative;
       z-index: 1;
     }
 
     .hero-badge {
-      display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: rgba(201,169,110,0.15);
-      border: 1px solid rgba(201,169,110,0.35);
-      border-radius: 20px;
-      padding: 5px 14px;
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      background: rgba(201, 169, 110, 0.14);
+      border: 1px solid rgba(201, 169, 110, 0.38);
+      border-radius: 999px;
       color: var(--gold);
-      margin-bottom: 14px;
+      display: inline-flex;
+      font-size: 0.72rem;
+      font-weight: 600;
+      gap: 7px;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+      padding: 6px 14px;
+      text-transform: uppercase;
     }
 
     .hero-badge::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
       background: var(--gold);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.8); }
+      border-radius: 50%;
+      content: '';
+      height: 6px;
+      width: 6px;
     }
 
     .hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: clamp(1.6rem, 5vw, 2.2rem);
       color: var(--white);
-      line-height: 1.25;
-      margin-bottom: 10px;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.85rem, 5vw, 2.7rem);
+      font-weight: 700;
       letter-spacing: -0.01em;
+      line-height: 1.2;
+      margin-bottom: 14px;
     }
 
     .hero h1 em {
@@ -153,991 +155,438 @@
     }
 
     .hero-sub {
-      font-size: 0.9rem;
-      color: rgba(255,255,255,0.72);
+      color: rgba(255, 255, 255, 0.76);
+      font-size: 0.98rem;
       font-weight: 300;
-      letter-spacing: 0.02em;
-      line-height: 1.55;
+      line-height: 1.65;
       margin: 0 auto;
-      max-width: 460px;
+      max-width: 520px;
     }
 
-    .hero-requirements {
-      display: grid;
-      gap: 8px;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      list-style: none;
-      margin: 18px auto 0;
-      max-width: 560px;
-    }
-
-    .hero-requirements li {
+    .hero-deadline {
       align-items: center;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.13);
       border-radius: var(--radius);
-      color: rgba(255,255,255,0.92);
-      display: flex;
-      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.92);
+      display: inline-flex;
+      font-size: 0.84rem;
       gap: 8px;
-      justify-content: center;
-      min-height: 42px;
-      padding: 8px 10px;
-    }
-
-    .requirement-check {
-      align-items: center;
-      background: var(--gold);
-      border-radius: 50%;
-      color: var(--navy);
-      display: inline-flex;
-      flex: 0 0 18px;
-      font-size: 0.68rem;
-      font-weight: 700;
-      height: 18px;
-      justify-content: center;
-      width: 18px;
-    }
-
-    .hero-cta {
-      align-items: center;
-      background: var(--gold);
-      border: 1px solid var(--gold);
-      border-radius: var(--radius);
-      color: var(--navy);
-      display: inline-flex;
-      font-size: 0.86rem;
-      font-weight: 600;
-      gap: 9px;
-      justify-content: center;
-      margin-top: 18px;
-      min-height: 46px;
-      padding: 11px 20px;
-      text-decoration: none;
-      transition: background var(--transition), border-color var(--transition), transform var(--transition);
-    }
-
-    .hero-cta:hover {
-      background: var(--gold-light);
-      border-color: var(--gold-light);
-      transform: translateY(-1px);
-    }
-
-    .hero-cta:focus-visible,
-    .email-option-btn:focus-visible,
-    .btn-submit:focus-visible,
-    .optional-details summary:focus-visible,
-    .upload-remove:focus-visible {
-      outline: 3px solid rgba(201,169,110,0.45);
-      outline-offset: 3px;
-    }
-
-    .hero-review {
-      color: rgba(255,255,255,0.58);
-      font-size: 0.7rem;
       line-height: 1.45;
-      margin-top: 10px;
+      margin-top: 20px;
+      padding: 10px 15px;
     }
 
-    /* ─── Main Card ─────────────────────────────────────── */
+    .hero-deadline strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
     .main {
-      max-width: 540px;
-      margin: 0 auto;
-      padding: 0 16px 60px;
+      margin: -34px auto 0;
+      max-width: 680px;
+      padding: 0 20px 56px;
+      position: relative;
+      z-index: 2;
     }
 
     .card {
       background: var(--white);
+      border: 1px solid rgba(201, 169, 110, 0.28);
       border-radius: 16px;
-      box-shadow: var(--shadow-lg);
-      margin-top: -20px;
-      padding: 32px 28px;
-      position: relative;
-      scroll-margin-top: 20px;
+      box-shadow: var(--shadow);
+      padding: 36px;
     }
 
-    .form-heading {
-      margin-bottom: 24px;
+    .card-heading {
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 26px;
+      padding-bottom: 22px;
       text-align: center;
     }
 
-    .form-heading h2 {
-      color: var(--navy);
+    .card-heading h2 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin-bottom: 6px;
+      font-size: 1.55rem;
+      margin-bottom: 8px;
     }
 
-    .form-heading p {
-      color: var(--slate-light);
-      font-size: 0.76rem;
-      line-height: 1.5;
-    }
-
-    /* ─── Form Styles ────────────────────────────────────── */
-    .form-group {
-      margin-bottom: 18px;
-      position: relative;
-    }
-
-    label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--navy);
-      margin-bottom: 6px;
-      letter-spacing: 0.01em;
-    }
-
-    label .req {
-      color: var(--gold);
-      margin-left: 2px;
-    }
-
-    label .opt {
-      color: var(--slate-light);
-      font-weight: 300;
-      font-size: 0.72rem;
-      margin-left: 4px;
-    }
-
-    input, select {
-      width: 100%;
-      height: 46px;
-      padding: 0 14px;
-      border: 1.5px solid rgba(12,35,64,0.15);
-      border-radius: var(--radius);
-      font-family: 'DM Sans', sans-serif;
+    .card-heading p {
+      color: var(--slate);
       font-size: 0.9rem;
-      color: var(--navy);
-      background: var(--white);
-      outline: none;
-      transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
-      -webkit-appearance: none;
-      appearance: none;
-    }
-
-    input::placeholder { color: rgba(74,96,128,0.4); }
-
-    input:focus, select:focus {
-      border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(201,169,110,0.18);
-    }
-
-    input.error, select.error {
-      border-color: var(--error);
-      background: var(--error-bg);
-    }
-
-    input.error:focus, select.error:focus {
-      box-shadow: 0 0 0 3px rgba(192,57,43,0.12);
-    }
-
-    input.valid {
-      border-color: var(--success);
-    }
-
-    /* Custom select arrow */
-    .select-wrapper {
-      position: relative;
-    }
-
-    .select-wrapper::after {
-      content: '';
-      position: absolute;
-      right: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 0;
-      height: 0;
-      border-left: 5px solid transparent;
-      border-right: 5px solid transparent;
-      border-top: 6px solid var(--slate);
-      pointer-events: none;
-    }
-
-    .select-wrapper select { padding-right: 36px; cursor: pointer; }
-
-    /* Field error message */
-    .field-error {
-      font-size: 0.72rem;
-      color: var(--error);
-      margin-top: 5px;
-      display: none;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .field-error.visible { display: flex; }
-
-    .field-help {
-      color: var(--slate-light);
-      font-size: 0.7rem;
-      line-height: 1.45;
-      margin-top: 6px;
-    }
-
-    /* ─── Email Registration Option ──────────────────────── */
-    .email-option {
-      background: var(--cream);
-      border: 1px solid rgba(201,169,110,0.35);
-      border-radius: var(--radius);
-      margin-top: 28px;
-      padding: 18px;
-      text-align: center;
-    }
-
-    .email-option-icon {
-      font-size: 1.35rem;
-      line-height: 1;
-      margin-bottom: 7px;
-    }
-
-    .email-option-title {
-      color: var(--navy);
-      font-family: 'Playfair Display', serif;
-      font-size: 1rem;
-      font-weight: 600;
-      margin-bottom: 5px;
-    }
-
-    .email-option-text {
-      color: var(--slate);
-      font-size: 0.8rem;
-      line-height: 1.55;
-      margin: 0 auto;
-      max-width: 390px;
-    }
-
-    .email-option-text strong { color: var(--navy); }
-
-    .email-option-btn {
-      align-items: center;
-      background: var(--white);
-      border: 1px solid rgba(12,35,64,0.16);
-      border-radius: var(--radius);
-      color: var(--navy);
-      display: inline-flex;
-      font-size: 0.82rem;
-      font-weight: 500;
-      gap: 7px;
-      justify-content: center;
-      margin-top: 12px;
-      padding: 9px 16px;
-      text-decoration: none;
-      transition: border-color var(--transition), transform var(--transition);
-    }
-
-    .email-option-btn:hover {
-      border-color: var(--gold);
-      transform: translateY(-1px);
-    }
-
-    .email-option-note {
-      color: var(--slate-light);
-      font-size: 0.68rem;
-      margin-top: 8px;
-    }
-
-    /* ─── Optional Details ───────────────────────────────── */
-    .optional-details {
-      border: 1px solid rgba(12,35,64,0.1);
-      border-radius: var(--radius);
-      margin: 2px 0 20px;
-      overflow: hidden;
-    }
-
-    .optional-details summary {
-      color: var(--navy);
-      cursor: pointer;
-      font-size: 0.8rem;
-      font-weight: 500;
-      list-style: none;
-      padding: 12px 42px 12px 14px;
-      position: relative;
-      text-align: left;
-    }
-
-    .optional-details summary::-webkit-details-marker { display: none; }
-
-    .optional-details summary::after {
-      color: var(--gold-dark);
-      content: '+';
-      font-size: 1.1rem;
-      font-weight: 400;
-      position: absolute;
-      right: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-
-    .optional-details[open] summary {
-      border-bottom: 1px solid rgba(12,35,64,0.08);
-    }
-
-    .optional-details[open] summary::after { content: '−'; }
-
-    .optional-summary-note {
-      color: var(--slate-light);
-      display: block;
-      font-size: 0.68rem;
-      font-weight: 300;
-      margin-top: 2px;
-    }
-
-    .optional-fields { padding: 16px 14px 0; }
-
-    .submit-hint {
-      color: var(--slate);
-      font-size: 0.72rem;
-      margin-top: 9px;
-      text-align: center;
-    }
-
-    /* ─── Submit Button ───────────────────────────────────── */
-    .btn-submit {
-      width: 100%;
-      height: 52px;
-      background: var(--navy);
-      color: var(--white);
-      border: none;
-      border-radius: var(--radius);
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.92rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .btn-submit::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, transparent 0%, rgba(201,169,110,0.08) 100%);
-    }
-
-    .btn-submit:hover:not(:disabled) {
-      background: #0e2b50;
-      box-shadow: 0 6px 20px rgba(12,35,64,0.3);
-      transform: translateY(-1px);
-    }
-
-    .btn-submit:active:not(:disabled) {
-      transform: translateY(0);
-    }
-
-    .btn-submit:disabled {
-      opacity: 0.7;
-      cursor: not-allowed;
-      transform: none;
-    }
-
-    .btn-arrow {
-      font-size: 1rem;
-      transition: transform var(--transition);
-    }
-
-    .btn-submit:hover:not(:disabled) .btn-arrow {
-      transform: translateX(4px);
-    }
-
-    /* Loading spinner */
-    .spinner {
-      display: none;
-      width: 18px;
-      height: 18px;
-      border: 2px solid rgba(255,255,255,0.3);
-      border-top-color: #fff;
-      border-radius: 50%;
-      animation: spin 0.7s linear infinite;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .btn-submit.loading .spinner { display: block; }
-    .btn-submit.loading .btn-text,
-    .btn-submit.loading .btn-arrow { display: none; }
-
-    /* ─── Submit Error Message ────────────────────────────── */
-    .submit-error {
-      display: none;
-      background: var(--error-bg);
-      border: 1px solid rgba(192,57,43,0.2);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      margin-top: 14px;
-      font-size: 0.82rem;
-      color: var(--error);
-      text-align: center;
-      line-height: 1.5;
-    }
-
-    .submit-error.visible { display: block; }
-
-    /* ─── Footer Note ─────────────────────────────────────── */
-    .form-footer {
-      margin-top: 16px;
-      text-align: center;
-      font-size: 0.72rem;
-      color: var(--slate-light);
       line-height: 1.6;
     }
 
-    /* ─── Security Note ───────────────────────────────────── */
-    .security-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 14px;
-      font-size: 0.7rem;
-      color: var(--slate-light);
+    .requirements {
+      display: grid;
+      gap: 14px;
+      list-style: none;
+      margin-bottom: 24px;
     }
 
-    .support-promise {
-      background: rgba(12,35,64,0.04);
+    .requirement {
+      align-items: flex-start;
+      background: var(--cream-light);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 42px 1fr;
+      padding: 18px;
+    }
+
+    .requirement-number {
+      align-items: center;
+      background: var(--navy);
+      border-radius: 50%;
+      color: var(--gold);
+      display: flex;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      height: 38px;
+      justify-content: center;
+      width: 38px;
+    }
+
+    .requirement h3 {
+      font-size: 0.98rem;
+      margin: 1px 0 5px;
+    }
+
+    .requirement p {
       color: var(--slate);
-      font-size: 0.76rem;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    .deadline-note {
+      background: rgba(201, 169, 110, 0.13);
+      border: 1px solid rgba(168, 130, 62, 0.28);
+      border-left: 4px solid var(--gold-dark);
+      border-radius: 8px;
+      color: var(--navy);
+      font-size: 0.84rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      padding: 13px 15px;
+    }
+
+    .email-panel {
+      background: var(--navy);
+      border-radius: var(--radius);
+      color: var(--white);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .email-panel h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .email-panel > p {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      margin: 0 auto 17px;
+      max-width: 480px;
+    }
+
+    .email-button {
+      align-items: center;
+      background: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 9px;
+      color: var(--navy);
+      display: inline-flex;
+      font-size: 0.92rem;
+      font-weight: 600;
+      gap: 9px;
+      justify-content: center;
+      min-height: 50px;
+      padding: 12px 22px;
+      text-decoration: none;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+      width: 100%;
+    }
+
+    .email-button:hover {
+      background: #d6b87e;
+      border-color: #d6b87e;
+      transform: translateY(-1px);
+    }
+
+    .email-button:focus-visible,
+    .nav-logo:focus-visible,
+    .page-footer a:focus-visible,
+    .email-address:focus-visible {
+      outline: 3px solid rgba(201, 169, 110, 0.55);
+      outline-offset: 3px;
+    }
+
+    .attachment-reminder {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 0.75rem;
+      line-height: 1.5;
+      margin-top: 12px;
+    }
+
+    .attachment-reminder strong {
+      color: var(--white);
+    }
+
+    .email-fallback {
+      border-top: 1px solid rgba(255, 255, 255, 0.13);
+      color: rgba(255, 255, 255, 0.68);
+      font-size: 0.75rem;
       line-height: 1.55;
       margin-top: 18px;
-      padding: 11px 14px;
-      text-align: center;
+      padding-top: 16px;
     }
 
-    .support-promise strong { color: var(--navy); }
-    .support-promise a {
-      color: var(--gold-dark);
-      font-weight: 500;
+    .email-address {
+      color: var(--gold);
+      font-weight: 600;
       overflow-wrap: anywhere;
-      text-decoration: none;
     }
 
-    /* ─── Page Footer ─────────────────────────────────────── */
-    .page-footer {
+    .process {
+      border-top: 1px solid var(--border);
+      margin-top: 28px;
+      padding-top: 26px;
+    }
+
+    .process h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      margin-bottom: 16px;
       text-align: center;
-      padding: 0 24px 40px;
-      font-size: 0.72rem;
+    }
+
+    .process-steps {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(3, 1fr);
+      list-style: none;
+    }
+
+    .process-step {
+      color: var(--slate);
+      font-size: 0.76rem;
+      line-height: 1.5;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .process-icon {
+      align-items: center;
+      background: rgba(46, 125, 94, 0.1);
+      border-radius: 50%;
+      color: var(--success);
+      display: flex;
+      font-size: 1rem;
+      height: 34px;
+      justify-content: center;
+      margin: 0 auto 8px;
+      width: 34px;
+    }
+
+    .process-step strong {
+      color: var(--navy);
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 3px;
+    }
+
+    .activation-note {
+      background: #edf6f2;
+      border: 1px solid rgba(46, 125, 94, 0.2);
+      border-radius: 8px;
+      color: #245f49;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      margin-top: 20px;
+      padding: 13px 15px;
+      text-align: center;
+    }
+
+    .privacy-note {
       color: var(--slate-light);
+      font-size: 0.71rem;
+      line-height: 1.5;
+      margin-top: 17px;
+      text-align: center;
+    }
+
+    .page-footer {
+      color: var(--slate-light);
+      font-size: 0.75rem;
+      line-height: 1.6;
+      padding: 0 20px 32px;
+      text-align: center;
     }
 
     .page-footer a {
       color: var(--slate);
-      text-decoration: none;
+      text-underline-offset: 2px;
     }
 
-    /* ─── Photo Upload ───────────────────────────────────── */
-    .upload-area {
-      border: 2px dashed rgba(12,35,64,0.2);
-      border-radius: var(--radius);
-      padding: 20px 16px;
-      text-align: center;
-      cursor: pointer;
-      transition: border-color var(--transition), background var(--transition);
-      position: relative;
-      background: rgba(245,240,232,0.5);
-    }
+    @media (max-width: 560px) {
+      .hero {
+        padding: 28px 18px 62px;
+      }
 
-    .upload-area:hover { border-color: var(--gold); background: rgba(201,169,110,0.04); }
-    .upload-area.drag-over { border-color: var(--gold); background: rgba(201,169,110,0.08); }
-    .upload-area.has-file { border-color: var(--success); border-style: solid; background: rgba(46,125,94,0.04); }
-    .upload-area.error-state { border-color: var(--error); background: var(--error-bg); }
+      .hero-deadline {
+        align-items: flex-start;
+        text-align: left;
+      }
 
-    .upload-area input[type="file"] {
-      position: absolute; inset: 0; opacity: 0; cursor: pointer;
-      width: 100%; height: 100%; border: none; background: none;
-    }
+      .main {
+        padding: 0 14px 44px;
+      }
 
-    .upload-icon { font-size: 1.8rem; margin-bottom: 6px; display: block; }
+      .card {
+        padding: 28px 18px;
+      }
 
-    .upload-label {
-      font-size: 0.82rem; font-weight: 500; color: var(--navy);
-      display: block; margin-bottom: 4px;
-    }
+      .requirement {
+        grid-template-columns: 38px 1fr;
+        padding: 15px;
+      }
 
-    .upload-hint {
-      font-size: 0.72rem; color: var(--slate-light);
-    }
+      .requirement-number {
+        height: 34px;
+        width: 34px;
+      }
 
-    .upload-preview {
-      display: none;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 14px;
-      background: var(--white);
-      border: 1.5px solid rgba(46,125,94,0.3);
-      border-radius: var(--radius);
-      margin-top: 10px;
-    }
+      .email-panel {
+        padding: 22px 16px;
+      }
 
-    .upload-preview.visible { display: flex; }
-
-    .upload-thumb {
-      width: 52px; height: 52px; object-fit: cover;
-      border-radius: 6px; flex-shrink: 0;
-      border: 1px solid rgba(12,35,64,0.1);
-    }
-
-    .upload-info { flex: 1; min-width: 0; text-align: left; }
-    .upload-filename { font-size: 0.8rem; font-weight: 500; color: var(--navy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .upload-filesize { font-size: 0.7rem; color: var(--slate-light); margin-top: 2px; }
-
-    .upload-remove {
-      background: none; border: none; cursor: pointer;
-      color: var(--slate-light); font-size: 1.1rem; padding: 4px;
-      flex-shrink: 0; line-height: 1;
-      transition: color var(--transition);
-    }
-    .upload-remove:hover { color: var(--error); }
-
-    /* ─── Responsive ──────────────────────────────────────── */
-    @media (max-width: 520px) {
-      .hero { padding: 24px 18px 42px; }
-      .hero-requirements {
-        gap: 6px;
+      .process-steps {
+        gap: 2px;
         grid-template-columns: 1fr;
-        max-width: 285px;
       }
-      .hero-requirements li {
-        justify-content: flex-start;
-        min-height: 34px;
-        padding: 6px 10px;
-      }
-    }
 
-    @media (max-width: 400px) {
-      .card { padding: 24px 18px; }
-      .email-option { padding: 16px 13px; }
+      .process-step {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 38px 1fr;
+        text-align: left;
+      }
+
+      .process-icon {
+        margin: 0;
+      }
     }
   </style>
 </head>
 <body>
-
-  <!-- Top Gold Line -->
   <div class="top-bar"></div>
 
-  <!-- Navigation -->
-  <nav>
+  <nav aria-label="Primary navigation">
     <a href="/" class="nav-logo">Ward Rain<span>&amp;</span>Sun</a>
   </nav>
 
-  <!-- Hero Header -->
-  <div class="hero">
+  <header class="hero">
     <div class="hero-content">
-      <div class="hero-badge">Warranty Registration</div>
-      <h1>Register Your<br><em>Lifetime Warranty</em></h1>
-      <p class="hero-sub">Register online in about 1 minute. Have these 3 things ready:</p>
-
-      <ul class="hero-requirements" aria-label="What you need to register">
-        <li><span class="requirement-check" aria-hidden="true">✓</span>Email address</li>
-        <li><span class="requirement-check" aria-hidden="true">✓</span>Amazon Order ID</li>
-        <li><span class="requirement-check" aria-hidden="true">✓</span>One clear product photo</li>
-      </ul>
-
-      <a class="hero-cta" href="#online-registration">Start Online Registration <span aria-hidden="true">↓</span></a>
-      <p class="hero-review">We'll review your submission and email you within 1–2 business days.</p>
+      <div class="hero-badge">Lifetime Warranty</div>
+      <h1>Activate Your<br><em>Lifetime Warranty</em></h1>
+      <p class="hero-sub">
+        Email us two simple items and our support team will personally review your registration.
+      </p>
+      <div class="hero-deadline">
+        <span aria-hidden="true">⏱</span>
+        <span>Please register <strong>within 30 days of purchase</strong>.</span>
+      </div>
     </div>
-  </div>
+  </header>
 
-  <!-- Main Content -->
-  <div class="main">
-    <div class="card" id="online-registration">
-
-      <div class="form-heading">
-        <h2>Register online</h2>
-        <p>Complete the three required fields below. Fields marked <span class="req">*</span> are required.</p>
+  <main class="main">
+    <section class="card" aria-labelledby="registration-heading">
+      <div class="card-heading">
+        <h2 id="registration-heading">Send Us 2 Things</h2>
+        <p>Email both items below to <strong>support@wardrainsun.com</strong>.</p>
       </div>
 
-      <!-- Form -->
-      <form id="warrantyForm" novalidate>
-
-        <div class="form-group">
-          <label for="email">Email Address <span class="req">*</span></label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="jane@example.com"
-            autocomplete="email"
-            inputmode="email"
-            required
-          />
-          <div class="field-error" id="emailError">⚠ Please enter a valid email address.</div>
-        </div>
-
-        <div class="form-group">
-          <label for="orderId">Amazon Order ID <span class="req">*</span></label>
-          <input
-            type="text"
-            id="orderId"
-            name="orderId"
-            placeholder="e.g. 114-1234567-8901234"
-            autocomplete="off"
-            required
-          />
-          <div class="field-help">Find this in Your Orders on Amazon. Example: 114-1234567-8901234.</div>
-          <div class="field-error" id="orderIdError">⚠ Please enter your Amazon Order ID.</div>
-        </div>
-
-        <!-- Photo Upload -->
-        <div class="form-group" id="photoGroup">
-          <label>Product Photo <span class="req">*</span></label>
-          <div class="upload-area" id="uploadArea">
-            <input type="file" id="photoFile" name="photoFile" accept="image/*" />
-            <span class="upload-icon">📷</span>
-            <span class="upload-label">Tap to take / upload a photo</span>
-            <span class="upload-hint">One clear photo of your umbrella · JPEG or PNG · Auto-compressed</span>
+      <ol class="requirements">
+        <li class="requirement">
+          <div class="requirement-number" aria-hidden="true">1</div>
+          <div>
+            <h3>Your Amazon Order ID</h3>
+            <p>Find it in Your Orders on Amazon. Example: 114-1234567-8901234.</p>
           </div>
-          <div class="upload-preview" id="uploadPreview">
-            <img class="upload-thumb" id="uploadThumb" src="" alt="Preview" />
-            <div class="upload-info">
-              <div class="upload-filename" id="uploadFilename"></div>
-              <div class="upload-filesize" id="uploadFilesize"></div>
-            </div>
-            <button type="button" class="upload-remove" id="uploadRemove" title="Remove photo">✕</button>
+        </li>
+        <li class="requirement">
+          <div class="requirement-number" aria-hidden="true">2</div>
+          <div>
+            <h3>One Clear Product Photo</h3>
+            <p>Attach a clear photo showing the full umbrella so we can confirm the correct product.</p>
           </div>
-          <div class="field-error" id="photoError">⚠ Please upload a photo of your product.</div>
-        </div>
+        </li>
+      </ol>
 
-        <details class="optional-details">
-          <summary>
-            Add optional details
-            <span class="optional-summary-note">These details can help us review your registration faster.</span>
-          </summary>
-          <div class="optional-fields">
-            <div class="form-group">
-              <label for="firstName">First Name <span class="opt">(optional)</span></label>
-              <input
-                type="text"
-                id="firstName"
-                name="firstName"
-                placeholder="Jane"
-                autocomplete="given-name"
-              />
-            </div>
+      <div class="deadline-note">
+        <strong>Registration deadline:</strong> Please send your Order ID and product photo within 30 days of purchase.
+      </div>
 
-            <div class="form-group">
-              <label for="productModel">Product Model <span class="opt">(optional)</span></label>
-              <div class="select-wrapper">
-                <select id="productModel" name="productModel">
-                  <option value="" selected>— Select your model —</option>
-                  <option value="Classic-A">Classic</option>
-                  <option value="Premium-C">Premium</option>
-                  <option value="Pro-D">Pro</option>
-                  <option value="Ultimate-F">Ultimate</option>
-                  <option value="Light=H">Light=H</option>
-                  <option value="OTHER">Other / Not Listed</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="purchaseDate">Purchase Date <span class="opt">(optional)</span></label>
-              <input
-                type="date"
-                id="purchaseDate"
-                name="purchaseDate"
-              />
-            </div>
-          </div>
-        </details>
-
-        <!-- Submit -->
-        <button type="submit" class="btn-submit" id="submitBtn">
-          <div class="spinner"></div>
-          <span class="btn-text">Submit My Registration</span>
-          <span class="btn-arrow">→</span>
-        </button>
-        <div class="submit-hint">We'll review your submission and email you within 1–2 business days.</div>
-
-        <!-- Submit Error -->
-        <div class="submit-error" id="submitError">
-          Something went wrong. Please try again or email us at
-          <a href="mailto:support@wardrainsun.com?subject=Warranty%20Support%20Request" style="color:var(--error);">support@wardrainsun.com</a>.
-        </div>
-
-        <!-- Footer -->
-        <div class="form-footer">
-          We use your information only to review and support your warranty registration. We never sell your data or send marketing spam.
-        </div>
-
-        <div class="security-note">
-          🔒 Secured &nbsp;·&nbsp; SSL encrypted &nbsp;·&nbsp; Data protected
-        </div>
-
-        <div class="support-promise">
-          <strong>Questions?</strong> Ward Rain&amp;Sun is here to help. Email
-          <a href="mailto:support@wardrainsun.com?subject=Warranty%20Support%20Request">support@wardrainsun.com</a> anytime.
-        </div>
-
-      </form>
-
-      <!-- Email Registration Option -->
-      <div class="email-option">
-        <div class="email-option-icon" aria-hidden="true">✉️</div>
-        <div class="email-option-title">Prefer to register by email?</div>
-        <p class="email-option-text">Send your <strong>Amazon Order ID</strong> and a <strong>clear product photo</strong> to <strong>support@wardrainsun.com</strong>.</p>
+      <div class="email-panel">
+        <h3>Ready to Register?</h3>
+        <p>The button opens a pre-filled email. Add your Order ID, attach the product photo, and send.</p>
         <a
-          class="email-option-btn"
-          href="mailto:support@wardrainsun.com?subject=Warranty%20Registration&amp;body=Hello%20Ward%20Rain%26Sun%20Support%2C%0D%0A%0D%0AI%27d%20like%20to%20register%20my%20product%20warranty.%20My%20details%20are%20below%3A%0D%0A%0D%0A1.%20Amazon%20Order%20ID%3A%0D%0A2.%20I%20have%20attached%20a%20clear%20photo%20of%20the%20umbrella.%0D%0A%0D%0AThank%20you%21"
-        >Register by Email <span aria-hidden="true">→</span></a>
-        <div class="email-option-note">Please attach the product photo before sending.</div>
+          class="email-button"
+          href="mailto:support@wardrainsun.com?subject=Warranty%20Registration&amp;body=Hello%20Ward%20Rain%26Sun%20Support%2C%0D%0A%0D%0AI%27d%20like%20to%20register%20my%20product%20warranty.%0D%0A%0D%0AAmazon%20Order%20ID%3A%0D%0A%0D%0AI%20have%20attached%20a%20clear%20photo%20of%20my%20umbrella.%0D%0A%0D%0AThank%20you%21"
+        >
+          <span aria-hidden="true">✉</span>
+          Email Your Warranty Registration
+        </a>
+        <div class="attachment-reminder">
+          <strong>Important:</strong> Your email app cannot attach the photo automatically. Please attach it before sending.
+        </div>
+        <div class="email-fallback">
+          If the button does not open your email app, send the two items directly to<br />
+          <a
+            class="email-address"
+            href="mailto:support@wardrainsun.com?subject=Warranty%20Registration"
+          >support@wardrainsun.com</a>
+        </div>
       </div>
-    </div><!-- /card -->
-  </div><!-- /main -->
 
-  <!-- Page Footer -->
-  <div class="page-footer">
-    <p>Questions? <a href="/support">Visit our Support page</a> or email <a href="mailto:support@wardrainsun.com?subject=Warranty%20Support%20Request">support@wardrainsun.com</a></p>
-    <p style="margin-top:6px;">&copy; 2025 Ward Rain&amp;Sun. All rights reserved.</p>
-  </div>
+      <section class="process" aria-labelledby="process-heading">
+        <h2 id="process-heading">What Happens Next</h2>
+        <ol class="process-steps">
+          <li class="process-step">
+            <span class="process-icon" aria-hidden="true">1</span>
+            <span><strong>Send your email</strong>Include the Order ID and photo.</span>
+          </li>
+          <li class="process-step">
+            <span class="process-icon" aria-hidden="true">2</span>
+            <span><strong>We review it</strong>Our team checks your information.</span>
+          </li>
+          <li class="process-step">
+            <span class="process-icon" aria-hidden="true">3</span>
+            <span><strong>We confirm activation</strong>Look for our reply within 1–2 business days.</span>
+          </li>
+        </ol>
+        <p class="activation-note">
+          Your warranty is activated after you receive a confirmation email from the Ward Rain&amp;Sun Support Team.
+        </p>
+      </section>
 
-  <!-- ─── JavaScript ───────────────────────────────────────── -->
-  <script>
-    const N8N_WEBHOOK_URL = 'https://vincent133.zeabur.app/webhook/warranty-registration';
+      <p class="privacy-note">
+        We use your information only to review and support your warranty registration.
+      </p>
+    </section>
+  </main>
 
-    // ─── Photo Upload & Compression ─────────────────────────
-    let compressedPhotoBase64 = null;
-    let compressedPhotoMime   = 'image/jpeg';
-
-    function formatBytes(bytes) {
-      if (bytes < 1024) return bytes + ' B';
-      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
-      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
-    }
-
-    async function compressImage(file) {
-      return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onload = (e) => {
-          const img = new Image();
-          img.onload = () => {
-            const MAX_W = 1200, MAX_H = 1200, QUALITY = 0.82;
-            let { width, height } = img;
-            if (width > MAX_W || height > MAX_H) {
-              const ratio = Math.min(MAX_W / width, MAX_H / height);
-              width  = Math.round(width  * ratio);
-              height = Math.round(height * ratio);
-            }
-            const canvas = document.createElement('canvas');
-            canvas.width = width; canvas.height = height;
-            canvas.getContext('2d').drawImage(img, 0, 0, width, height);
-            const dataUrl = canvas.toDataURL('image/jpeg', QUALITY);
-            resolve(dataUrl);
-          };
-          img.onerror = reject;
-          img.src = e.target.result;
-        };
-        reader.onerror = reject;
-        reader.readAsDataURL(file);
-      });
-    }
-
-    function setPhotoPreview(dataUrl, filename, originalSize) {
-      const compressedBytes = Math.round((dataUrl.length - 22) * 3 / 4);
-      document.getElementById('uploadThumb').src     = dataUrl;
-      document.getElementById('uploadFilename').textContent = filename;
-      document.getElementById('uploadFilesize').textContent =
-        `${formatBytes(compressedBytes)} (compressed from ${formatBytes(originalSize)})`;
-      document.getElementById('uploadPreview').classList.add('visible');
-      document.getElementById('uploadArea').classList.add('has-file');
-      document.getElementById('uploadArea').classList.remove('error-state');
-      document.getElementById('photoError').classList.remove('visible');
-    }
-
-    function clearPhoto() {
-      compressedPhotoBase64 = null;
-      document.getElementById('photoFile').value = '';
-      document.getElementById('uploadPreview').classList.remove('visible');
-      document.getElementById('uploadArea').classList.remove('has-file', 'error-state');
-      document.getElementById('uploadThumb').src = '';
-      document.getElementById('photoError').classList.remove('visible');
-    }
-
-    function showPhotoError(message) {
-      compressedPhotoBase64 = null;
-      document.getElementById('uploadPreview').classList.remove('visible');
-      document.getElementById('uploadArea').classList.remove('has-file');
-      document.getElementById('uploadArea').classList.add('error-state');
-      document.getElementById('uploadThumb').src = '';
-      document.getElementById('photoError').textContent = message;
-      document.getElementById('photoError').classList.add('visible');
-    }
-
-    document.getElementById('photoFile').addEventListener('change', async (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      if (!file.type.startsWith('image/')) {
-        showPhotoError('⚠ Please upload an image file.');
-        return;
-      }
-      try {
-        const dataUrl = await compressImage(file);
-        compressedPhotoBase64 = dataUrl;
-        compressedPhotoMime   = 'image/jpeg';
-        setPhotoPreview(dataUrl, file.name, file.size);
-      } catch {
-        showPhotoError('⚠ Could not process image. Please try another file.');
-      }
-    });
-
-    document.getElementById('uploadRemove').addEventListener('click', clearPhoto);
-
-    // Drag-and-drop
-    const uploadArea = document.getElementById('uploadArea');
-    uploadArea.addEventListener('dragover',  (e) => { e.preventDefault(); uploadArea.classList.add('drag-over'); });
-    uploadArea.addEventListener('dragleave', ()  => uploadArea.classList.remove('drag-over'));
-    uploadArea.addEventListener('drop', async (e) => {
-      e.preventDefault();
-      uploadArea.classList.remove('drag-over');
-      const file = e.dataTransfer.files[0];
-      if (file) {
-        document.getElementById('photoFile').value = '';
-        if (!file.type.startsWith('image/')) {
-          showPhotoError('⚠ Please upload an image file.');
-          return;
-        }
-        try {
-          const dataUrl = await compressImage(file);
-          compressedPhotoBase64 = dataUrl;
-          compressedPhotoMime   = 'image/jpeg';
-          setPhotoPreview(dataUrl, file.name, file.size);
-        } catch {
-          showPhotoError('⚠ Could not process image. Please try another file.');
-        }
-      }
-    });
-
-    // ─── Date Constraints ───────────────────────────────────
-    const dateInput = document.getElementById('purchaseDate');
-    const today = new Date();
-    const maxDate = today.toISOString().split('T')[0];
-    dateInput.max = maxDate;
-
-    // ─── Field Validation ────────────────────────────────────
-    function validateField(id, condition, errorId) {
-      const el = document.getElementById(id);
-      const err = document.getElementById(errorId);
-      if (!condition) {
-        el.classList.add('error');
-        el.classList.remove('valid');
-        err.classList.add('visible');
-        return false;
-      } else {
-        el.classList.remove('error');
-        el.classList.add('valid');
-        err.classList.remove('visible');
-        return true;
-      }
-    }
-
-    function isValidEmail(email) {
-      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    }
-
-    // Live validation on blur
-    document.getElementById('email').addEventListener('blur', () => {
-      const v = document.getElementById('email').value.trim();
-      validateField('email', isValidEmail(v), 'emailError');
-    });
-
-    document.getElementById('orderId').addEventListener('blur', () => {
-      const v = document.getElementById('orderId').value.trim();
-      validateField('orderId', v.length > 0, 'orderIdError');
-    });
-
-    // ─── Form Submit ────────────────────────────────────────
-    document.getElementById('warrantyForm').addEventListener('submit', async (e) => {
-      e.preventDefault();
-
-      const firstName    = document.getElementById('firstName').value.trim();
-      const lastName     = '';
-      const email        = document.getElementById('email').value.trim();
-      const orderId      = document.getElementById('orderId').value.trim();
-      const productModel = document.getElementById('productModel').value;
-      const purchaseDate = document.getElementById('purchaseDate').value;
-
-      // Full validation
-      let valid = true;
-      if (!validateField('email', isValidEmail(email), 'emailError')) valid = false;
-      if (!validateField('orderId', orderId.length > 0, 'orderIdError')) valid = false;
-
-      // Photo validation
-      if (!compressedPhotoBase64) {
-        showPhotoError('⚠ Please upload a photo of your product.');
-        valid = false;
-      }
-
-      if (!valid) {
-        // Scroll to first error
-        document.querySelector('input.error, select.error, .upload-area.error-state')
-          ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        return;
-      }
-
-      // Loading state
-      const btn = document.getElementById('submitBtn');
-      const submitError = document.getElementById('submitError');
-      btn.classList.add('loading');
-      btn.disabled = true;
-      submitError.classList.remove('visible');
-
-      const payload = {
-        firstName,
-        lastName,
-        email,
-        orderId,
-        productModel,
-        purchaseDate,
-        photoBase64:  compressedPhotoBase64,
-        photoMimeType: compressedPhotoMime,
-        submittedAt: new Date().toISOString(),
-        source: 'warranty-form',
-        userAgent: navigator.userAgent
-      };
-
-      try {
-        const res = await fetch(N8N_WEBHOOK_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-        // Keep submitted details in this tab for the success page. This avoids
-        // exposing personal information in the URL or browser history.
-        try {
-          sessionStorage.setItem('wardWarrantySubmission', JSON.stringify({
-            firstName,
-            email,
-            orderId
-          }));
-        } catch (storageError) {
-          console.warn('Could not save warranty details for the success page:', storageError);
-        }
-
-        window.location.href = '/warranty-success';
-
-      } catch (err) {
-        console.error('Submission error:', err);
-        btn.classList.remove('loading');
-        btn.disabled = false;
-        submitError.classList.add('visible');
-        submitError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    });
-  </script>
-
+  <footer class="page-footer">
+    <p>
+      Questions? <a href="/support">Visit our Support page</a> or email
+      <a href="mailto:support@wardrainsun.com?subject=Warranty%20Support%20Request">support@wardrainsun.com</a>.
+    </p>
+    <p>&copy; 2026 Ward Rain&amp;Sun. All rights reserved.</p>
+  </footer>
 </body>
 </html>

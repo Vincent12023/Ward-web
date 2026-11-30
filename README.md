@@ -1,14 +1,14 @@
 # Ward Rain&Sun — Official Website
 
-Static website. 4 pages. Zero dependencies. Deploys to Vercel for free.
+Static website with zero build dependencies. Deploys directly to Vercel.
 
 ## File Structure
 
 ```
 /
 ├── index.html              首页 Home
-├── warranty.html           保修激活 Warranty Registration
-├── warranty-success.html   提交成功 Success Page
+├── warranty.html           保修激活（人工邮件登记） Manual Email Registration
+├── warranty-success.html   旧在线表单成功页 Legacy Form Success Page
 ├── support.html            售后支持 Support & FAQ
 ├── css/
 │   └── style.css           共用样式 Shared Styles
@@ -26,45 +26,37 @@ Static website. 4 pages. Zero dependencies. Deploys to Vercel for free.
 
 ---
 
-## ✏️ Things to Update Before Launch
+## Current Warranty Registration Workflow
 
-### 1. Product Models (warranty.html)
-Find this comment and update the `<option>` list with your real SKUs:
-```html
-<!-- ✏️ UPDATE: Add your actual product models here -->
-```
+The production warranty page does not submit to a backend or N8N.
 
-### 2. Form Submission Endpoint (warranty.html)
-The form currently runs in "development mode" (no real submission).
-To connect a real backend, pick ONE of these options:
+1. The customer sends the following to `support@wardrainsun.com` within 30 days of purchase:
+   - Amazon Order ID
+   - One clear product photo
+2. Support checks for duplicates and reviews the information.
+3. Support records the registration in the existing Google Sheet.
+4. The warranty becomes active only after Support sends a confirmation email.
 
-**Option A — Formspree (recommended, free 50/month)**
-1. Sign up at formspree.io
-2. Create a new form
-3. Copy your endpoint (looks like: https://formspree.io/f/abcdefgh)
-4. Replace this line in warranty.html:
-   ```js
-   const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
-   ```
+Requests received after 30 days are not automatically rejected. Support may approve them case by case, but this exception is an internal rule and is not advertised on the customer page.
 
-**Option B — Tally.so (recommended for 0 code)**
-1. Create account at tally.so
-2. Build form with fields: First Name, Email, Amazon Order ID, Product, Purchase Date
-3. In Tally settings → Redirects: set success URL to https://wardrainsun.com/warranty-success.html
-4. In warranty.html: delete the `<form>` block and uncomment the Tally embed block
+The `mailto:` button cannot attach a photo automatically, so the page explicitly reminds customers to attach it before sending.
 
-### 3. Amazon Review Link (warranty-success.html)
-Update the "Leave a review" link to point to your specific product listing:
-```html
-<a href="https://www.amazon.com/review/create-review/?asin=YOUR_ASIN" ...>
-```
-Replace YOUR_ASIN with your product's ASIN.
+## Warranty V2 Status
 
-### 4. Contact Email
-If you change support@wardrainsun.com, search-replace across all files.
+Warranty V2 is paused because the Zeabur-hosted N8N service is unavailable. Its implementation history, previews, reports and latest handoff are preserved on:
 
-### 5. Copyright Year
-Update `&copy; 2025` in the footers to the current year.
+- Branch: `codex/warranty-v2-stage6a`
+- Tag: `warranty-v2-paused-2026-11-30`
+
+Do not merge that branch into production while the project is paused. Resume only after N8N has been migrated, affected credentials have been rotated, and the full end-to-end test suite can be repeated.
+
+## Before Publishing
+
+1. Verify the `mailto:` button opens a message to `support@wardrainsun.com`.
+2. Verify the subject is `Warranty Registration`.
+3. Test the page at desktop and mobile widths.
+4. Confirm the support team can access the mailbox and existing Google Sheet.
+5. Keep the support email and copyright year current across all public pages.
 
 ---
 
