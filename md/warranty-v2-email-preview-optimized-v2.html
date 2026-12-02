@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Local-only preview of proposed Warranty V2 customer email layouts." />
+  <meta name="robots" content="noindex,nofollow,noarchive" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Warranty V2 Email Preview — Ward Rain&amp;Sun</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy-950: #07182d;
+      --navy-900: #0c2340;
+      --navy-800: #153657;
+      --gold-500: #c9a96e;
+      --cream-100: #f8f4ed;
+      --cream-200: #f1e9dc;
+      --slate-700: #405570;
+      --slate-500: #5b6f87;
+      --white: #ffffff;
+      --green-700: #236b50;
+      --green-100: #eaf6f0;
+      --amber-800: #745616;
+      --amber-100: #fff7df;
+      --border: rgba(12, 35, 64, 0.16);
+      --shadow: 0 24px 70px rgba(7, 24, 45, 0.13);
+      color-scheme: light;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(201, 169, 110, 0.15), transparent 28rem),
+        var(--cream-100);
+      color: var(--navy-900);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    a {
+      font: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #2f72c4;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 12px;
+      z-index: 20;
+      transform: translateY(-180%);
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--navy-900);
+      padding: 10px 14px;
+      font-weight: 800;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .preview-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 48px;
+      border-bottom: 1px solid rgba(116, 86, 22, 0.2);
+      background: var(--amber-100);
+      color: var(--amber-800);
+      padding: 9px 20px;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    .preview-bar strong {
+      letter-spacing: 0.055em;
+      text-transform: uppercase;
+    }
+
+    .preview-bar strong::before {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 8px;
+      border-radius: 999px;
+      background: #d59d18;
+      content: "";
+      vertical-align: 1px;
+    }
+
+    .site-header {
+      background:
+        radial-gradient(circle at 84% 18%, rgba(201, 169, 110, 0.17), transparent 22rem),
+        linear-gradient(135deg, var(--navy-950), var(--navy-900) 58%, #102e4e);
+      color: var(--white);
+    }
+
+    .header-inner {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 34px 0 38px;
+    }
+
+    .brand {
+      margin: 0 0 22px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.035em;
+    }
+
+    .brand span {
+      color: var(--gold-500);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--gold-500);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    .intro {
+      max-width: 750px;
+      margin: 16px 0 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 1rem;
+    }
+
+    main {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 36px 0 70px;
+    }
+
+    .control-panel {
+      display: grid;
+      gap: 22px;
+      margin-bottom: 28px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.88);
+      padding: 22px;
+      box-shadow: 0 15px 45px rgba(7, 24, 45, 0.08);
+    }
+
+    .control-group {
+      min-width: 0;
+    }
+
+    .control-label {
+      display: block;
+      margin: 0 0 9px;
+      color: var(--slate-700);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .segmented {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .segmented button {
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--navy-900);
+      padding: 9px 15px;
+      cursor: pointer;
+      font-weight: 750;
+    }
+
+    .segmented button[aria-pressed="true"] {
+      border-color: var(--navy-900);
+      background: var(--navy-900);
+      color: var(--white);
+    }
+
+    .control-note {
+      margin: -8px 0 0;
+      color: var(--slate-500);
+      font-size: 0.86rem;
+    }
+
+    .mail-meta {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 9px;
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--white);
+      padding: 16px 18px;
+      box-shadow: 0 10px 35px rgba(7, 24, 45, 0.07);
+    }
+
+    .meta-line {
+      display: grid;
+      grid-template-columns: 70px minmax(0, 1fr);
+      gap: 10px;
+      min-width: 0;
+      font-size: 0.9rem;
+    }
+
+    .meta-line strong {
+      color: var(--slate-500);
+    }
+
+    .meta-line span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .preview-stage {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: #e9edf1;
+      box-shadow: var(--shadow);
+      padding: 34px 18px;
+    }
+
+    .email-shell {
+      width: min(100%, 640px);
+      margin: 0 auto;
+      transition: width 180ms ease;
+    }
+
+    .preview-stage[data-viewport="mobile"] .email-shell {
+      width: min(100%, 390px);
+    }
+
+    .plain-text {
+      min-height: 540px;
+      margin: 0;
+      border-radius: 4px;
+      background: var(--white);
+      color: #20252b;
+      padding: 30px;
+      font: 15px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      box-shadow: 0 5px 25px rgba(7, 24, 45, 0.12);
+    }
+
+    .follow-up-test {
+      display: grid;
+      gap: 13px;
+      margin-top: 24px;
+      border: 1px solid rgba(35, 107, 80, 0.22);
+      border-radius: 16px;
+      background: var(--green-100);
+      padding: 18px;
+      color: #174c39;
+    }
+
+    .follow-up-test h2 {
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .follow-up-test p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .follow-up-test a {
+      justify-self: start;
+      border-radius: 9px;
+      background: var(--green-700);
+      color: var(--white);
+      padding: 11px 15px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    details {
+      border-top: 1px solid rgba(35, 107, 80, 0.18);
+      padding-top: 12px;
+    }
+
+    summary {
+      min-height: 44px;
+      cursor: pointer;
+      font-weight: 750;
+    }
+
+    .prefill-copy {
+      margin: 8px 0 0;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.68);
+      padding: 12px;
+      color: #214535;
+      font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (min-width: 900px) {
+      .control-panel {
+        grid-template-columns: minmax(0, 1.75fr) minmax(190px, 0.65fr) minmax(190px, 0.65fr);
+        align-items: end;
+      }
+
+      .control-note {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .preview-bar {
+        display: block;
+      }
+
+      .preview-bar span {
+        display: block;
+        margin-top: 2px;
+      }
+
+      .header-inner,
+      main {
+        width: min(100% - 28px, 1120px);
+      }
+
+      .header-inner {
+        padding: 25px 0 28px;
+      }
+
+      .brand {
+        margin-bottom: 16px;
+      }
+
+      .intro {
+        margin-top: 12px;
+        font-size: 0.93rem;
+      }
+
+      main {
+        padding-top: 20px;
+      }
+
+      .control-panel {
+        gap: 18px;
+        padding: 16px;
+      }
+
+      .segmented {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .segmented button {
+        width: 100%;
+        border-radius: 10px;
+        text-align: left;
+      }
+
+      .meta-line {
+        grid-template-columns: 1fr;
+        gap: 1px;
+      }
+
+      .preview-stage {
+        border-radius: 14px;
+        padding: 14px 7px;
+      }
+
+      .plain-text {
+        padding: 20px 15px;
+        font-size: 13px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#email-preview">Skip to email preview</a>
+
+  <div class="preview-bar" role="status">
+    <strong>Local draft · Optimized copy</strong>
+    <span>No Webhook, Sheet write, or email send</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="brand">Ward Rain<span>&amp;</span>Sun</p>
+      <p class="eyebrow">Warranty V2 · email preview</p>
+      <h1>Clearer emails with one obvious next step.</h1>
+      <p class="intro">Review the optimized customer, administrator, and Lucky Draw emails before updating any N8N workflow template.</p>
+    </div>
+  </header>
+
+  <main id="email-preview" tabindex="-1">
+    <section class="control-panel" aria-labelledby="controls-title">
+      <h2 id="controls-title" class="sr-only">Preview controls</h2>
+
+      <div class="control-group">
+        <span class="control-label">Email scenario</span>
+        <div class="segmented" aria-label="Email scenario">
+          <button type="button" data-scenario="confirmation-missing" aria-pressed="true">Q1/Q2 · photo needed</button>
+          <button type="button" data-scenario="confirmation-complete" aria-pressed="false">Q1/Q2 · photo received</button>
+          <button type="button" data-scenario="day7" aria-pressed="false">Day 7 reminder</button>
+          <button type="button" data-scenario="day14" aria-pressed="false">Day 14 · incomplete</button>
+          <button type="button" data-scenario="activation" aria-pressed="false">Activation · active</button>
+          <button type="button" data-scenario="rejection" aria-pressed="false">Rejection · not activated</button>
+          <button type="button" data-scenario="admin-standard" aria-pressed="false">Admin · standard</button>
+          <button type="button" data-scenario="admin-late" aria-pressed="false">Admin · late review</button>
+          <button type="button" data-scenario="admin-incomplete" aria-pressed="false">Admin · incomplete</button>
+          <button type="button" data-scenario="lucky-draw-winner" aria-pressed="false">Lucky Draw · winner</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Preview width</span>
+        <div class="segmented" aria-label="Preview width">
+          <button type="button" data-viewport="desktop" aria-pressed="true">Desktop</button>
+          <button type="button" data-viewport="mobile" aria-pressed="false">Mobile</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Format</span>
+        <div class="segmented" aria-label="Email format">
+          <button type="button" data-format="html" aria-pressed="true">HTML</button>
+          <button type="button" data-format="text" aria-pressed="false">Plain text</button>
+        </div>
+      </div>
+
+      <p class="control-note" id="control-note">Customers should hit Reply directly in the original email thread first. Use the support link only if starting a separate follow-up.</p>
+    </section>
+
+    <section class="mail-meta" aria-label="Email routing preview">
+      <div class="meta-line"><strong>Subject</strong><span id="subject-line"></span></div>
+      <div class="meta-line"><strong>To</strong><span id="to-line">Customer email</span></div>
+      <div class="meta-line"><strong>From</strong><span>Ward Rain&amp;Sun Warranty &lt;noreply@warranty.wardrainsun.com&gt;</span></div>
+      <div class="meta-line"><strong>Reply-To</strong><span id="reply-to-line">support@wardrainsun.com</span></div>
+      <div class="meta-line"><strong>BCC</strong><span id="bcc-line">wardrainsun@outlook.com</span></div>
+    </section>
+
+    <section class="preview-stage" id="preview-stage" data-viewport="desktop" aria-label="Rendered email preview">
+      <div class="email-shell" id="email-shell"></div>
+    </section>
+
+    <aside class="follow-up-test" id="follow-up-test" aria-labelledby="follow-up-title">
+      <h2 id="follow-up-title">Prefilled support link test</h2>
+      <p><strong>Recommended order:</strong> hit <strong>Reply</strong> in the same email thread first. Use this link only when starting a separate follow-up is necessary.</p>
+      <a id="mailto-test" href="mailto:support@wardrainsun.com">Open prefilled support email</a>
+      <details>
+        <summary>Show the prefilled subject and body</summary>
+        <div class="prefill-copy" id="prefill-copy"></div>
+      </details>
+    </aside>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const sample = {
+        firstName: "Alex",
+        registrationId: "WR-A7C4-92F1-D8E6-3B5A",
+        orderId: "123-1234567-1234567",
+        luckyDrawDeadline: "October 22, 2026"
+      };
+
+      const followUpText = "Already replied? If you haven't heard back within 3 business days, check your spam or junk folder, then reply again in this thread or email support@wardrainsun.com.";
+      const openCloseInstructionUrl = "https://www.dropbox.com/scl/fi/qlebh0v4olwb3d69ul2lh/Instruction-Ward-Rain-Sun.jpg?rlkey=wea94pl4g0opakh1repbzj0ln&st=vcnk8xpb&dl=0";
+      const foldingInstructionUrl = "https://www.dropbox.com/scl/fi/8kq3z42uyiemncgak28yd/align-the-umbrella-cloth-along-where-the-arrow-points.jpg?rlkey=31giclp9vqubycm2rkwyplmb0&st=4yvnm4wg&dl=0";
+      const openCloseInstructionUrlHtml = openCloseInstructionUrl.replace(/&/g, "&amp;");
+      const foldingInstructionUrlHtml = foldingInstructionUrl.replace(/&/g, "&amp;");
+      const state = {
+        scenario: "confirmation-missing",
+        viewport: "desktop",
+        format: "html"
+      };
+
+      const shell = document.getElementById("email-shell");
+      const stage = document.getElementById("preview-stage");
+      const subjectLine = document.getElementById("subject-line");
+      const toLine = document.getElementById("to-line");
+      const replyToLine = document.getElementById("reply-to-line");
+      const bccLine = document.getElementById("bcc-line");
+      const controlNote = document.getElementById("control-note");
+      const mailtoTest = document.getElementById("mailto-test");
+      const prefillCopy = document.getElementById("prefill-copy");
+      const followUpTest = document.getElementById("follow-up-test");
+
+      const emailFrameStart = `
+        <div role="article" aria-label="Customer warranty email" style="margin:0;background:#ffffff;color:#26384d;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 5px 25px rgba(7,24,45,.12);">
+          <div style="background:#0c2340;padding:22px 26px;color:#ffffff;">
+            <div style="font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:bold;letter-spacing:.4px;">Ward Rain <span style="color:#c9a96e;">&amp;</span> Sun</div>
+            <div style="margin-top:4px;color:#d9e2ec;font-size:12px;letter-spacing:1.1px;text-transform:uppercase;">Warranty registration</div>
+          </div>
+          <div style="padding:30px 26px 32px;">`;
+
+      const emailFrameEnd = `
+            <div style="margin-top:27px;border-top:1px solid #e1e6eb;padding-top:20px;color:#405570;">
+              <p style="margin:0;">Warm regards,</p>
+              <p style="margin:2px 0 0;font-weight:bold;color:#0c2340;">Ward Rain&amp;Sun Support Team</p>
+            </div>
+          </div>
+        </div>`;
+
+      const luckyDrawFrameStart = `
+        <div role="article" aria-label="Lucky Draw winner email" style="margin:0;background:#ffffff;color:#26384d;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;box-shadow:0 5px 25px rgba(7,24,45,.12);">
+          <div style="background:#0c2340;padding:22px 26px;color:#ffffff;">
+            <div style="font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:bold;letter-spacing:.4px;">Ward Rain <span style="color:#c9a96e;">&amp;</span> Sun</div>
+            <div style="margin-top:4px;color:#d9e2ec;font-size:12px;letter-spacing:1.1px;text-transform:uppercase;">Lucky Draw winner notification</div>
+          </div>
+          <div style="padding:30px 26px 32px;">`;
+
+      const luckyDrawFrameEnd = `
+            <div style="margin-top:27px;border-top:1px solid #e1e6eb;padding-top:20px;color:#405570;">
+              <p style="margin:0;">Best regards,</p>
+              <p style="margin:2px 0 0;font-weight:bold;color:#0c2340;">Vivian <span style="font-weight:normal;color:#60748a;">|</span> Ward Rain&amp;Sun Support Team</p>
+            </div>
+          </div>
+        </div>`;
+
+      function statusBox(text, tone = "pending") {
+        const styles = tone === "active"
+          ? "border-left-color:#236b50;background:#eaf6f0;color:#184c39;"
+          : tone === "rejected"
+            ? "border-left-color:#a8322a;background:#fdf0ee;color:#74231e;"
+            : "border-left-color:#c9a96e;background:#fff7df;color:#563f11;";
+        return `<div style="margin:18px 0 22px;border-left:4px solid;padding:13px 16px;${styles}"><strong>${text}</strong></div>`;
+      }
+
+      function followUpBox() {
+        return `
+          <div style="margin:24px 0 0;border-radius:8px;background:#eef5f1;padding:15px 16px;color:#214d3b;">
+            <p style="margin:0;font-size:14px;"><strong>Need to follow up?</strong><br>${followUpText.replace("support@wardrainsun.com", `<a href="${buildMailto()}" style="color:#176448;font-weight:bold;overflow-wrap:anywhere;">support@wardrainsun.com</a>`)}</p>
+          </div>`;
+      }
+
+      function registrationDetails() {
+        return `
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:22px 0 0;border-collapse:collapse;font-size:14px;color:#405570;">
+            <tr>
+              <td style="border-top:1px solid #e1e6eb;padding:14px 0 0;"><strong style="color:#0c2340;">Registration ID:</strong> ${sample.registrationId}</td>
+            </tr>
+          </table>`;
+      }
+
+      function confirmationHtml(photoNeeded) {
+        const actionHeader = photoNeeded
+          ? "2 quick things to reply with"
+          : "1 quick reply to activate";
+
+        const actionCard = photoNeeded
+          ? `
+            <div style="margin:12px 0 0;border:1px solid #d9e1e7;border-radius:8px;background:#f3f6f8;padding:16px 18px;color:#0c2340;">
+              <p style="margin:0 0 10px;font-size:16px;"><strong>1. Type these two answers:</strong></p>
+              <div style="border-radius:6px;background:#ffffff;border:1px solid #e1e6eb;padding:11px 14px;font-size:17px;line-height:1.6;">
+                <strong>Q1. Yes</strong><br>
+                <strong>Q2. Yes</strong>
+              </div>
+              <p style="margin:14px 0 0;font-size:16px;"><strong>2. Attach 1 clear photo</strong> showing the full umbrella.</p>
+            </div>`
+          : `
+            <div style="margin:12px 0 0;border:1px solid #d9e1e7;border-radius:8px;background:#f3f6f8;padding:16px 18px;color:#0c2340;">
+              <p style="margin:0 0 10px;font-size:16px;"><strong>Type these two answers:</strong></p>
+              <div style="border-radius:6px;background:#ffffff;border:1px solid #e1e6eb;padding:11px 14px;font-size:17px;line-height:1.6;">
+                <strong>Q1. Yes</strong><br>
+                <strong>Q2. Yes</strong>
+              </div>
+              <p style="margin:12px 0 0;font-size:14px;color:#236b50;"><strong>&#10003; Photo already received</strong> — no need to attach another one.</p>
+            </div>`;
+
+        const nextStepText = photoNeeded
+          ? "Once we receive your reply and photo, we will verify your Amazon Order ID and email you as soon as your Lifetime Warranty is active."
+          : "Once we receive your reply, we will verify your Amazon Order ID and email you as soon as your Lifetime Warranty is active.";
+
+        return emailFrameStart + `
+          <p style="margin:0 0 10px;">Hello ${sample.firstName},</p>
+          <p style="margin:0;">Thanks for registering your Ward Rain&amp;Sun umbrella! Your registration is almost complete.</p>
+          ${statusBox("Status: Not active yet — please reply to this email.")}
+
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:23px;line-height:1.25;">${actionHeader}</h1>
+          <p style="margin:7px 0 0;color:#405570;">Just hit <strong>Reply</strong> to this email and include:</p>
+          ${actionCard}
+
+          <div style="margin-top:26px;border-top:1px solid #e1e6eb;padding-top:20px;">
+            <p style="margin:0 0 14px;color:#5b6f87;font-size:13px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;">What Q1 &amp; Q2 confirm</p>
+
+            <div style="margin-bottom:20px;">
+              <p style="margin:0 0 5px;color:#0c2340;"><strong>Q1. Know how to get fast support?</strong></p>
+              <p style="margin:0;color:#26384d;">Most inquiries get a response within <strong>3 business days</strong>. For the fastest help, always reply to this email with your <strong>Amazon Order ID</strong>.</p>
+            </div>
+
+            <div>
+              <p style="margin:0 0 6px;color:#0c2340;"><strong>Q2. Know how to open &amp; close it properly? <span style="color:#8a5a00;">(Important)</span></strong></p>
+              <p style="margin:0 0 10px;">The canopy opens and collapses automatically, while the shaft closes manually:</p>
+              <div style="border-left:3px solid #c9a96e;padding-left:14px;">
+                <p style="margin:0 0 8px;"><strong>To open:</strong> Unfasten the strap, gently shake the canopy loose, and press the button once.</p>
+                <p style="margin:0;"><strong>To close:</strong> Press the button once to collapse the canopy. Then place one hand on the handle and one on the top tip, and push together firmly until it <strong>clicks</strong>.</p>
+              </div>
+              <p style="margin:12px 0 0;font-size:15px;color:#0c2340;"><strong>Proper handling protects the frame and extends your umbrella's life.</strong></p>
+            </div>
+          </div>
+
+          <div style="margin:24px 0 0;">
+            <p style="margin:0 0 5px;color:#0c2340;"><strong>What happens next</strong></p>
+            <p style="margin:0;">${nextStepText}</p>
+          </div>
+
+          ${registrationDetails()}
+          ${followUpBox()}
+        ` + emailFrameEnd;
+      }
+
+      function day7Html() {
+        return emailFrameStart + `
+          <p style="margin:0 0 10px;">Hello ${sample.firstName},</p>
+          <p style="margin:0;">Just a friendly reminder—your Ward Rain&amp;Sun warranty registration is still waiting on your quick reply.</p>
+          ${statusBox("Status: Not active yet — 1 minute to finish.")}
+
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:23px;line-height:1.25;">Reply to this email with:</h1>
+          <div style="margin:12px 0 0;border:1px solid #d9e1e7;border-radius:8px;background:#f3f6f8;padding:16px 18px;color:#0c2340;">
+            <p style="margin:0 0 8px;"><strong>1.</strong> <strong>Q1. Yes</strong> and <strong>Q2. Yes</strong></p>
+            <p style="margin:0;"><strong>2.</strong> <strong>1 clear photo</strong> showing the full umbrella</p>
+          </div>
+
+          <p style="margin:18px 0 0;"><strong>No need to fill out the form again.</strong> Simply hit <strong>Reply</strong> right here with those two items.</p>
+          <p style="margin:12px 0 0;color:#405570;font-size:15px;">Can't find our first email? Check your spam or junk folder—or just reply directly to this reminder instead.</p>
+          ${registrationDetails()}
+          ${followUpBox()}
+        ` + emailFrameEnd;
+      }
+
+      function day14Html() {
+        return emailFrameStart + `
+          <p style="margin:0 0 10px;">Hello ${sample.firstName},</p>
+          ${statusBox("Status: Incomplete — your warranty is not active yet.")}
+
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:23px;line-height:1.25;">Still want to activate your Lifetime Warranty?</h1>
+          <p style="margin:10px 0 0;">We haven't received your confirmation reply and umbrella photo yet, so your registration is currently paused.</p>
+
+          <div style="margin:20px 0 0;border-radius:8px;background:#f3f6f8;padding:16px 18px;color:#0c2340;">
+            <p style="margin:0;"><strong>Easy to pick up where you left off:</strong><br>Just hit <strong>Reply</strong> to this email (with <strong>Q1. Yes</strong>, <strong>Q2. Yes</strong>, and 1 full umbrella photo). You do not need to submit the registration form again.</p>
+          </div>
+
+          ${registrationDetails()}
+          ${followUpBox()}
+        ` + emailFrameEnd;
+      }
+
+      function activationHtml() {
+        return emailFrameStart + `
+          <p style="margin:0 0 10px;">Hello ${sample.firstName},</p>
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.25;">1. Activation confirmed</h1>
+          ${statusBox("Your Lifetime Warranty is now active.", "active")}
+          <p style="margin:0;">Thank you for confirming—no further action is needed.</p>
+          <p style="margin:12px 0 0;">Your Lifetime Warranty covers manufacturing defects and product issues under normal use (loss or theft is not covered).</p>
+
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:20px 0 0;border-collapse:collapse;font-size:14px;color:#405570;">
+            <tr>
+              <td style="border-top:1px solid #e1e6eb;padding:14px 0 6px;"><strong style="color:#0c2340;">Registration ID:</strong> ${sample.registrationId}</td>
+            </tr>
+            <tr>
+              <td style="padding:6px 0 14px;"><strong style="color:#0c2340;">Amazon Order ID:</strong> ${sample.orderId}</td>
+            </tr>
+          </table>
+
+          <h2 style="margin:22px 0 12px;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.3;">2. Two quick care tips</h2>
+          <div style="border-radius:8px;background:#f3f6f8;padding:16px 17px;">
+            <p style="margin:0 0 6px;color:#0c2340;"><strong>1. Open &amp; close properly</strong></p>
+            <p style="margin:0;">Unfasten the strap and gently shake the canopy loose before opening. To close, press the button once, then use both hands (handle + top tip) to push together until it clicks.</p>
+            <p style="margin:9px 0 0;"><a href="${openCloseInstructionUrlHtml}" style="color:#176448;font-weight:bold;overflow-wrap:anywhere;">View illustrated open &amp; close guide &rarr;</a></p>
+
+            <div style="margin:16px 0;border-top:1px solid #d9e1e7;"></div>
+
+            <p style="margin:0 0 6px;color:#0c2340;"><strong>2. Fold neatly</strong></p>
+            <p style="margin:0;">Smooth and align the fabric along its natural folds before sliding it back into the sleeve.</p>
+            <p style="margin:9px 0 0;"><a href="${foldingInstructionUrlHtml}" style="color:#176448;font-weight:bold;overflow-wrap:anywhere;">View illustrated folding guide &rarr;</a></p>
+          </div>
+
+          <h2 style="margin:22px 0 10px;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.3;">3. Need help?</h2>
+          <div style="border-radius:8px;background:#eef5f1;padding:15px 16px;color:#214d3b;">
+            <p style="margin:0;font-size:14px;">Questions anytime? Just reply to this email or contact <a href="${buildMailto()}" style="color:#176448;font-weight:bold;overflow-wrap:anywhere;">support@wardrainsun.com</a>. Most inquiries receive an initial response within <strong>3 business days</strong> (check spam/junk if you don't see our reply).</p>
+          </div>
+        ` + emailFrameEnd;
+      }
+
+      function rejectionHtml() {
+        return emailFrameStart + `
+          <p style="margin:0 0 10px;">Hello ${sample.firstName},</p>
+          ${statusBox("Your warranty registration was not activated.", "rejected")}
+
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:23px;line-height:1.25;">We couldn't verify your Amazon Order ID</h1>
+          <p style="margin:10px 0 0;"><strong>Reason:</strong> The Amazon Order ID provided could not be verified in our records.</p>
+
+          <div style="margin:20px 0 0;border-radius:8px;background:#f3f6f8;padding:15px 17px;">
+            <p style="margin:0;"><strong>Think this was a typo or have more details?</strong><br>Reply directly to this email (or write to <a href="${buildMailto()}" style="color:#176448;font-weight:bold;overflow-wrap:anywhere;">support@wardrainsun.com</a>) with your correct order details and Registration ID, and we'll gladly review it again.</p>
+          </div>
+
+          ${registrationDetails()}
+          <p style="margin:20px 0 0;color:#60748a;font-size:13px;">This decision does not affect any consumer rights that cannot be excluded under applicable law.</p>
+        ` + emailFrameEnd;
+      }
+
+      function adminPreviewData() {
+        if (state.scenario === "admin-late") {
+          return {
+            status: "awaiting_customer_confirmation",
+            eligibility: "late_manual_review",
+            replyStatus: "pending",
+            photoStatus: "missing",
+            allowedActions: "Documented exception approval or Reject",
+            nextStep: "Review the purchase evidence and product condition. Ordinary approval is disabled for this record.",
+            subject: `[TEST] [${sample.registrationId}] Warranty registration requires late manual review`
+          };
+        }
+        if (state.scenario === "admin-incomplete") {
+          return {
+            status: "incomplete",
+            eligibility: "standard_30_day",
+            replyStatus: "pending",
+            photoStatus: "received",
+            allowedActions: "Documented exception approval only",
+            nextStep: "Review the required evidence, then use the secure page if a documented exception approval is appropriate.",
+            subject: `[TEST] [${sample.registrationId}] Warranty registration requires exception review`
+          };
+        }
+        return {
+          status: "awaiting_customer_confirmation",
+          eligibility: "standard_30_day",
+          replyStatus: "pending",
+          photoStatus: "received",
+          allowedActions: "Approve or Reject",
+          nextStep: "Wait for the customer reply. After it arrives, open the secure page and complete every required approval check.",
+          subject: `[TEST] [${sample.registrationId}] Warranty registration waiting for customer confirmation`
+        };
+      }
+
+      function adminReviewUrl() {
+        return `https://vincent133.zeabur.app/webhook/warranty-review-v2-test?registrationId=${encodeURIComponent(sample.registrationId)}&token=PREVIEW_ONLY_NOT_A_REAL_TOKEN`;
+      }
+
+      function adminHtml() {
+        const data = adminPreviewData();
+        const reviewUrl = adminReviewUrl();
+        return `
+          <div role="article" aria-label="Warranty administrator notification" style="margin:0;background:#ffffff;color:#26384d;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;box-shadow:0 5px 25px rgba(7,24,45,.12);">
+            <div style="background:#0c2340;padding:20px 24px;color:#ffffff;">
+              <div style="font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:bold;">Ward Rain <span style="color:#c9a96e;">&amp;</span> Sun</div>
+              <div style="margin-top:4px;color:#d9e2ec;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Warranty administrator review</div>
+            </div>
+            <div style="padding:26px 24px 30px;">
+              <h1 style="margin:0;color:#0c2340;font-size:23px;line-height:1.3;">Registration ${sample.registrationId}</h1>
+              <div style="margin:17px 0 21px;border-left:4px solid #c9a96e;background:#fff7df;padding:13px 15px;color:#563f11;">
+                <strong>Current status:</strong> ${data.status}<br>
+                <strong>Eligibility:</strong> ${data.eligibility}
+              </div>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;background:#f3f6f8;border-radius:8px;color:#405570;">
+                <tr><td style="padding:14px 16px 5px;"><strong style="color:#0c2340;">Customer email:</strong> customer@example.com</td></tr>
+                <tr><td style="padding:5px 16px;"><strong style="color:#0c2340;">Amazon Order ID:</strong> ${sample.orderId}</td></tr>
+                <tr><td style="padding:5px 16px;"><strong style="color:#0c2340;">Product model:</strong> Auto Open Close Umbrella</td></tr>
+                <tr><td style="padding:5px 16px;"><strong style="color:#0c2340;">Purchase date:</strong> 2026-10-16</td></tr>
+                <tr><td style="padding:5px 16px;"><strong style="color:#0c2340;">Customer reply:</strong> ${data.replyStatus}</td></tr>
+                <tr><td style="padding:5px 16px;"><strong style="color:#0c2340;">Photo status:</strong> ${data.photoStatus}</td></tr>
+                <tr><td style="padding:5px 16px 14px;"><strong style="color:#0c2340;">Review link expires:</strong> 2026-10-30T00:00:00.000Z</td></tr>
+              </table>
+              <div style="margin:21px 0 0;">
+                <p style="margin:0 0 5px;color:#0c2340;"><strong>Available on the secure review page</strong></p>
+                <p style="margin:0;">${data.allowedActions}</p>
+              </div>
+              <div style="margin:17px 0 0;">
+                <p style="margin:0 0 5px;color:#0c2340;"><strong>Next step</strong></p>
+                <p style="margin:0;">${data.nextStep}</p>
+              </div>
+              <div style="margin:23px 0;">
+                <a href="${reviewUrl}" style="display:inline-block;border-radius:7px;background:#0c2340;color:#ffffff;text-decoration:none;font-weight:bold;padding:12px 18px;">Open secure review page</a>
+              </div>
+              <div style="border-left:4px solid #236b50;background:#eef5f1;padding:12px 14px;color:#214d3b;font-size:14px;">Opening the review page does not approve, reject, or modify the registration. A decision is recorded only after the review form is submitted.</div>
+              <div style="margin-top:23px;border-top:1px solid #e1e6eb;padding-top:17px;color:#60748a;font-size:13px;">Ward Rain&amp;Sun Warranty System</div>
+            </div>
+          </div>`;
+      }
+
+      function adminText() {
+        const data = adminPreviewData();
+        return `WARD RAIN&SUN WARRANTY REVIEW
+
+Registration ID: ${sample.registrationId}
+Current status: ${data.status}
+Eligibility status: ${data.eligibility}
+
+CUSTOMER AND REGISTRATION
+Customer email: customer@example.com
+Amazon Order ID: ${sample.orderId}
+Product model: Auto Open Close Umbrella
+Purchase date: 2026-10-16
+Customer reply status: ${data.replyStatus}
+Photo status: ${data.photoStatus}
+Review link expires: 2026-10-30T00:00:00.000Z
+
+AVAILABLE ON THE SECURE REVIEW PAGE
+${data.allowedActions}
+
+NEXT STEP
+${data.nextStep}
+
+Open secure review page:
+${adminReviewUrl()}
+
+Opening the review page does not approve, reject, or modify the registration.
+A decision is recorded only after the review form is submitted.
+
+Ward Rain&Sun Warranty System`;
+      }
+
+      function luckyDrawWinnerHtml() {
+        return luckyDrawFrameStart + `
+          <p style="margin:0 0 10px;">Hi ${sample.firstName},</p>
+          ${statusBox("Great news—you're a Lucky Draw winner! 🎉")}
+
+          <h1 style="margin:0;color:#0c2340;font-family:Georgia,'Times New Roman',serif;font-size:23px;line-height:1.25;">You won a Ward Rain&amp;Sun mini travel umbrella</h1>
+          <p style="margin:10px 0 0;">Congratulations! You've been selected in our Lucky Draw to receive a brand-new mini travel umbrella (Black or Red, selected at random).</p>
+
+          <div style="margin:20px 0 0;border-left:4px solid #c9a96e;background:#fff7df;padding:15px 16px;color:#563f11;">
+            <p style="margin:0 0 8px;"><strong>How to claim (reply within 7 days — by ${sample.luckyDrawDeadline}):</strong></p>
+            <p style="margin:0;">Hit <strong>Reply</strong> to this email with your <strong>full name</strong> and <strong>shipping address</strong> so we can ship your prize. If we don't hear back by ${sample.luckyDrawDeadline}, we may need to select another winner.</p>
+          </div>
+
+          <div style="margin:22px 0 0;border-radius:8px;background:#f3f6f8;padding:16px 17px;">
+            <p style="margin:0 0 9px;color:#0c2340;"><strong>Why you'll love your mini umbrella</strong></p>
+            <ul style="margin:0;padding-left:21px;">
+              <li style="margin:0 0 8px;"><strong>Pocket size:</strong> Folds down to just 6.5 inches for purses, backpacks, or travel bags.</li>
+              <li style="margin:0 0 8px;"><strong>Ultra-lightweight:</strong> Weighs only 6.08 oz—easy to carry every day.</li>
+              <li style="margin:0;"><strong>Everyday rain backup:</strong> Compact personal rain coverage whenever you need it.</li>
+            </ul>
+          </div>
+
+          <div style="margin:20px 0 0;">
+            <p style="margin:0 0 5px;color:#0c2340;"><strong>Quick care tip</strong></p>
+            <p style="margin:0;color:#405570;">Designed for everyday rain protection—please avoid strong winds and severe weather to keep it in great shape.</p>
+          </div>
+
+          <p style="margin:20px 0 0;">Thanks again for entering our Lucky Draw and choosing Ward Rain&amp;Sun!</p>
+        ` + luckyDrawFrameEnd;
+      }
+
+      function confirmationText(photoNeeded) {
+        const actionTitle = photoNeeded
+          ? "2 QUICK THINGS TO REPLY WITH"
+          : "1 QUICK REPLY TO ACTIVATE";
+
+        const actionLines = photoNeeded
+          ? `1. Type these two answers:
+   Q1. Yes
+   Q2. Yes
+
+2. Attach 1 clear photo showing the full umbrella.`
+          : `Type these two answers:
+   Q1. Yes
+   Q2. Yes
+
+(Photo already received — no need to attach another one.)`;
+
+        const nextStepText = photoNeeded
+          ? "Once we receive your reply and photo, we will verify your Amazon Order ID and email you as soon as your Lifetime Warranty is active."
+          : "Once we receive your reply, we will verify your Amazon Order ID and email you as soon as your Lifetime Warranty is active.";
+
+        return `Hello ${sample.firstName},
+
+Thanks for registering your Ward Rain&Sun umbrella! Your registration is almost complete.
+
+STATUS: NOT ACTIVE YET — PLEASE REPLY TO THIS EMAIL.
+
+${actionTitle}
+Just hit Reply to this email and include:
+
+${actionLines}
+
+WHAT Q1 & Q2 CONFIRM
+
+Q1. Know how to get fast support?
+Most inquiries get a response within 3 business days. For the fastest help, always reply to this email with your Amazon Order ID.
+
+Q2. Know how to open & close it properly? (Important)
+The canopy opens and collapses automatically, while the shaft closes manually:
+- To open: Unfasten the strap, gently shake the canopy loose, and press the button once.
+- To close: Press the button once to collapse the canopy. Then place one hand on the handle and one on the top tip, and push together firmly until it clicks.
+
+Proper handling protects the frame and extends your umbrella's life.
+
+WHAT HAPPENS NEXT
+${nextStepText}
+
+Registration ID: ${sample.registrationId}
+
+NEED TO FOLLOW UP?
+${followUpText}
+
+Warm regards,
+Ward Rain&Sun Support Team`;
+      }
+
+      function day7Text() {
+        return `Hello ${sample.firstName},
+
+Just a friendly reminder—your Ward Rain&Sun warranty registration is still waiting on your quick reply.
+
+STATUS: NOT ACTIVE YET — 1 MINUTE TO FINISH.
+
+REPLY TO THIS EMAIL WITH:
+1. Q1. Yes and Q2. Yes
+2. 1 clear photo showing the full umbrella
+
+No need to fill out the form again. Simply hit Reply right here with those two items.
+
+Can't find our first email? Check your spam or junk folder—or just reply directly to this reminder instead.
+
+Registration ID: ${sample.registrationId}
+
+NEED TO FOLLOW UP?
+${followUpText}
+
+Warm regards,
+Ward Rain&Sun Support Team`;
+      }
+
+      function day14Text() {
+        return `Hello ${sample.firstName},
+
+STATUS: INCOMPLETE — YOUR WARRANTY IS NOT ACTIVE YET.
+
+STILL WANT TO ACTIVATE YOUR LIFETIME WARRANTY?
+We haven't received your confirmation reply and umbrella photo yet, so your registration is currently paused.
+
+EASY TO PICK UP WHERE YOU LEFT OFF:
+Just hit Reply to this email (with Q1. Yes, Q2. Yes, and 1 full umbrella photo). You do not need to submit the registration form again.
+
+Registration ID: ${sample.registrationId}
+
+NEED TO FOLLOW UP?
+${followUpText}
+
+Warm regards,
+Ward Rain&Sun Support Team`;
+      }
+
+      function activationText() {
+        return `Hello ${sample.firstName},
+
+1. ACTIVATION CONFIRMED
+
+Your Lifetime Warranty is now active.
+
+Thank you for confirming—no further action is needed.
+Your Lifetime Warranty covers manufacturing defects and product issues under normal use (loss or theft is not covered).
+
+Registration ID: ${sample.registrationId}
+Amazon Order ID: ${sample.orderId}
+
+2. TWO QUICK CARE TIPS
+
+1. OPEN & CLOSE PROPERLY
+Unfasten the strap and gently shake the canopy loose before opening. To close, press the button once, then use both hands (handle + top tip) to push together until it clicks.
+
+View illustrated open & close guide:
+${openCloseInstructionUrl}
+
+2. FOLD NEATLY
+Smooth and align the fabric along its natural folds before sliding it back into the sleeve.
+
+View illustrated folding guide:
+${foldingInstructionUrl}
+
+3. NEED HELP?
+Questions anytime? Just reply to this email or contact support@wardrainsun.com. Most inquiries receive an initial response within 3 business days (check spam/junk if you don't see our reply).
+
+Warm regards,
+Ward Rain&Sun Support Team`;
+      }
+
+      function rejectionText() {
+        return `Hello ${sample.firstName},
+
+YOUR WARRANTY REGISTRATION WAS NOT ACTIVATED.
+
+WE COULDN'T VERIFY YOUR AMAZON ORDER ID
+Reason: The Amazon Order ID provided could not be verified in our records.
+
+THINK THIS WAS A TYPO OR HAVE MORE DETAILS?
+Reply directly to this email (or write to support@wardrainsun.com) with your correct order details and Registration ID, and we'll gladly review it again.
+
+Registration ID: ${sample.registrationId}
+
+This decision does not affect any consumer rights that cannot be excluded under applicable law.
+
+Warm regards,
+Ward Rain&Sun Support Team`;
+      }
+
+      function luckyDrawWinnerText() {
+        return `Hi ${sample.firstName},
+
+GREAT NEWS—YOU'RE A LUCKY DRAW WINNER! 🎉
+
+YOU WON A WARD RAIN&SUN MINI TRAVEL UMBRELLA
+Congratulations! You've been selected in our Lucky Draw to receive a brand-new mini travel umbrella (Black or Red, selected at random).
+
+HOW TO CLAIM (REPLY WITHIN 7 DAYS — BY ${sample.luckyDrawDeadline.toUpperCase()}):
+Hit Reply to this email with your full name and shipping address so we can ship your prize. If we don't hear back by ${sample.luckyDrawDeadline}, we may need to select another winner.
+
+WHY YOU'LL LOVE YOUR MINI UMBRELLA
+- Pocket size: Folds down to just 6.5 inches for purses, backpacks, or travel bags.
+- Ultra-lightweight: Weighs only 6.08 oz—easy to carry every day.
+- Everyday rain backup: Compact personal rain coverage whenever you need it.
+
+QUICK CARE TIP
+Designed for everyday rain protection—please avoid strong winds and severe weather to keep it in great shape.
+
+Thanks again for entering our Lucky Draw and choosing Ward Rain&Sun!
+
+Best regards,
+Vivian | Ward Rain&Sun Support Team`;
+      }
+
+      function getSubject() {
+        if (state.scenario.startsWith("admin-")) {
+          return adminPreviewData().subject;
+        }
+        if (state.scenario === "lucky-draw-winner") {
+          return "Great news—you won a Ward Rain&Sun mini travel umbrella!";
+        }
+        if (state.scenario === "activation") {
+          return "Your lifetime warranty registration is active";
+        }
+        if (state.scenario === "rejection") {
+          return "We could not activate your warranty registration";
+        }
+        if (state.scenario === "day14") {
+          return "Your warranty registration is incomplete";
+        }
+        if (state.scenario === "day7") {
+          return "Reminder: 1 quick reply to activate your warranty";
+        }
+        return "One quick reply to activate your Ward Rain&Sun warranty";
+      }
+
+      function buildMailto() {
+        const isLuckyDrawWinner = state.scenario === "lucky-draw-winner";
+        const subject = isLuckyDrawWinner
+          ? "Lucky Draw prize claim"
+          : `[${sample.registrationId}] Warranty registration confirmation`;
+        const body = isLuckyDrawWinner
+          ? `Hello Ward Rain&Sun Support,
+
+I am replying to claim my Lucky Draw prize.
+
+Shipping name:
+Shipping address:
+City, State ZIP:
+
+Thank you.`
+          : state.scenario === "activation"
+            ? `Hello Ward Rain&Sun Support,
+
+I have a question about my active warranty registration.
+
+Registration ID: ${sample.registrationId}
+Amazon Order ID: ${sample.orderId}
+
+My question:
+`
+            : state.scenario === "rejection"
+              ? `Hello Ward Rain&Sun Support,
+
+I would like to provide updated order details for my warranty registration.
+
+Registration ID: ${sample.registrationId}
+Amazon Order ID: 
+
+Additional details:
+`
+              : `Hello Ward Rain&Sun Support,
+
+Q1. Yes
+Q2. Yes
+
+Registration ID: ${sample.registrationId}
+Amazon Order ID: ${sample.orderId}
+`;
+        return `mailto:support@wardrainsun.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      }
+
+      function updatePressed(selector, value, attribute) {
+        document.querySelectorAll(selector).forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset[attribute] === value));
+        });
+      }
+
+      function render() {
+        const photoNeeded = state.scenario === "confirmation-missing";
+        const isDay7 = state.scenario === "day7";
+        const isDay14 = state.scenario === "day14";
+        const isActivation = state.scenario === "activation";
+        const isRejection = state.scenario === "rejection";
+        const isLuckyDrawWinner = state.scenario === "lucky-draw-winner";
+        const isAdmin = state.scenario.startsWith("admin-");
+        const plainText = isAdmin
+          ? adminText()
+          : isLuckyDrawWinner
+          ? luckyDrawWinnerText()
+          : isActivation
+          ? activationText()
+          : isRejection
+          ? rejectionText()
+          : isDay14
+          ? day14Text()
+          : isDay7
+          ? day7Text()
+          : confirmationText(photoNeeded);
+
+        subjectLine.textContent = getSubject();
+        stage.dataset.viewport = state.viewport;
+        toLine.textContent = isAdmin ? "3234459142@qq.com" : "Customer email";
+        replyToLine.textContent = isAdmin ? "—" : "support@wardrainsun.com";
+        bccLine.textContent = isAdmin ? "—" : "wardrainsun@outlook.com";
+        controlNote.textContent = isAdmin
+          ? "Administrator emails only open the secure review page. Decisions are submitted on that page, never from the email itself."
+          : "Customers should hit Reply directly in the original email thread first. Use the support link only if starting a separate follow-up.";
+        followUpTest.hidden = isAdmin;
+
+        if (state.format === "html") {
+          shell.innerHTML = isAdmin
+            ? adminHtml()
+            : isLuckyDrawWinner
+            ? luckyDrawWinnerHtml()
+            : isActivation
+            ? activationHtml()
+            : isRejection
+            ? rejectionHtml()
+            : isDay14
+            ? day14Html()
+            : isDay7
+            ? day7Html()
+            : confirmationHtml(photoNeeded);
+        } else {
+          shell.replaceChildren();
+          const pre = document.createElement("pre");
+          pre.className = "plain-text";
+          pre.textContent = plainText;
+          shell.appendChild(pre);
+        }
+
+        if (!isAdmin) {
+          const mailto = buildMailto();
+          mailtoTest.href = mailto;
+          const params = new URLSearchParams(mailto.split("?")[1]);
+          prefillCopy.textContent = `To: support@wardrainsun.com
+Subject: ${params.get("subject")}
+
+${params.get("body")}`;
+        }
+
+        updatePressed("[data-scenario]", state.scenario, "scenario");
+        updatePressed("[data-viewport]", state.viewport, "viewport");
+        updatePressed("[data-format]", state.format, "format");
+      }
+
+      document.querySelectorAll("[data-scenario]").forEach((button) => {
+        button.addEventListener("click", () => {
+          state.scenario = button.dataset.scenario;
+          render();
+        });
+      });
+
+      document.querySelectorAll("[data-viewport]").forEach((button) => {
+        button.addEventListener("click", () => {
+          state.viewport = button.dataset.viewport;
+          render();
+        });
+      });
+
+      document.querySelectorAll("[data-format]").forEach((button) => {
+        button.addEventListener("click", () => {
+          state.format = button.dataset.format;
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
